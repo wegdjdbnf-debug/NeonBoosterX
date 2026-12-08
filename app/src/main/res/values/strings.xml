@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEON BOOSTER X</string>
+    <string name="app_tagline">Ultimate Gaming Hub</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_performance">Performance</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_profile">Profile</string>
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="status_normal">Normal</string>
+    <string name="status_warning">Warning</string>
+    <string name="status_unavailable">Unavailable</string>
+    <string name="unsupported_device">Not supported by this device</string>
+    <string name="unsupported_android">Needs a newer Android version</string>
+    <string name="unsupported_restricted">Android doesn\'t let apps read this</string>
+    <string name="loading_init">Initializing</string>
+    <string name="label_yes">Yes</string>
+    <string name="label_no">No</string>
+    <string name="home_subtitle">Live readings from your phone</string>
+    <string name="home_device_status">Device status</string>
+    <string name="home_scan_device">Scan device</string>
+    <string name="home_scan_again">Scan again</string>
+    <string name="home_scanning">Scanning:</string>
+    <string name="home_scan_done_fmt">Scan finished at %1$s</string>
+    <string name="home_scan_hint">Run a scan to check every reading Android lets apps see on this phone.</string>
+    <string name="home_android_fmt">Android %1$s · API %2$d</string>
+    <string name="stat_ram">RAM</string>
+    <string name="stat_storage">Storage</string>
+    <string name="stat_battery">Battery</string>
+    <string name="stat_thermal">System thermal</string>
+    <string name="stat_temperature">Battery temp</string>
+    <string name="stat_refresh">Display refresh</string>
+    <string name="stat_fps_ui">App UI frame rate</string>
+    <string name="stat_ram_sub_fmt">%1$s of %2$s used</string>
+    <string name="stat_storage_sub_fmt">%1$s free of %2$s</string>
+    <string name="stat_thermal_sub_fmt">System thermal: %1$s</string>
+    <string name="home_game_perf_title">Game performance</string>
+    <string name="home_game_perf_body">Not available. Android doesn\'t let regular apps read another game\'s FPS or performance, so nothing is shown instead of a guess.</string>
+    <string name="home_quick_title">Quick actions</string>
+    <string name="quick_scan">Scan device</string>
+    <string name="quick_library">Game library</string>
+    <string name="quick_monitor">Performance monitor</string>
+    <string name="quick_tools">Gaming tools</string>
+    <string name="home_alert_hot">Your phone is running warm. Take a break or lower the in-game graphics.</string>
+    <string name="home_alert_battery">Battery is low. Plug in before a long session.</string>
+    <string name="home_active_session_fmt">Session running: %1$s</string>
+    <string name="scan_step_device">Device</string>
+    <string name="scan_step_memory">Memory</string>
+    <string name="scan_step_storage">Storage</string>
+    <string name="scan_step_battery">Battery</string>
+    <string name="scan_step_thermal">Thermal</string>
+    <string name="scan_step_network">Network</string>
+    <string name="scan_step_display">Display</string>
+    <string name="scan_step_games">Library</string>
+    <string name="thermal_none">Normal</string>
+    <string name="thermal_light">Light</string>
+    <string name="thermal_moderate">Moderate</string>
+    <string name="thermal_severe">Severe</string>
+    <string name="thermal_critical">Critical</string>
+    <string name="thermal_emergency">Emergency</string>
+    <string name="thermal_shutdown">Shutdown</string>
+    <string name="games_title">Game library</string>
+    <string name="games_slots_fmt">%1$d of %2$d slots used</string>
+    <string name="games_search_hint">Search games</string>
+    <string name="filter_all">All</string>
+    <string name="filter_installed">Installed</string>
+    <string name="filter_not_installed">Not installed</string>
+    <string name="sort_label">Sort</string>
+    <string name="sort_popularity">Most opened</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_last_played">Last played</string>
+    <string name="sort_note">\"Most opened\" counts how often you open a game from this app. Neon Booster X shows no Play Store rankings because there is no official public data source for them.</string>
+    <string name="game_status_installed">Installed</string>
+    <string name="game_status_missing">Not installed</string>
+    <string name="game_open">Open game</string>
+    <string name="game_not_installed_btn">Not installed</string>
+    <string name="game_profile">Game profile</string>
+    <string name="game_last_played_fmt">Last opened %1$s</string>
+    <string name="game_never_played">Not opened from this app yet</string>
+    <string name="game_opened_fmt">Opened %1$d times here</string>
+    <string name="games_empty_title">Your library is empty</string>
+    <string name="games_empty_body">Add up to 10 games. Pick them from your installed apps or type a name.</string>
+    <string name="games_empty_filtered_title">No games match</string>
+    <string name="games_empty_filtered_body">Change the search or filters to see more.</string>
+    <string name="games_add">Add game</string>
+    <string name="add_title">Add a game</string>
+    <string name="add_tab_installed">Installed apps</string>
+    <string name="add_tab_manual">Details</string>
+    <string name="add_search_apps">Search apps</string>
+    <string name="add_only_games">Only apps Android marks as games</string>
+    <string name="add_loading_apps">Reading apps</string>
+    <string name="add_no_apps">No apps match. Turn off the games-only filter or add the game by name.</string>
+    <string name="add_failed_apps">Couldn\'t read installed apps</string>
+    <string name="add_pick_hint">Add the game by typing its name in the Details tab.</string>
+    <string name="add_field_name">Game name</string>
+    <string name="add_field_package">Package name (optional, needed to open the game)</string>
+    <string name="add_field_category">Category</string>
+    <string name="add_confirm">Add to library</string>
+    <string name="add_result_added">Game added</string>
+    <string name="add_result_full">Library is full. Remove a game first.</string>
+    <string name="add_result_duplicate">That game is already in your library</string>
+    <string name="add_result_invalid">Enter a game name</string>
+    <string name="delete_title">Remove game?</string>
+    <string name="delete_body_fmt">Remove %1$s from your library? The game stays installed on your phone.</string>
+    <string name="delete_done">Game removed</string>
+    <string name="profile_title_fmt">%1$s profile</string>
+    <string name="profile_break">Break reminder</string>
+    <string name="profile_break_off">Off</string>
+    <string name="profile_break_fmt">%1$d min</string>
+    <string name="profile_dnd">Suggest Do Not Disturb before opening</string>
+    <string name="profile_graphics">Graphics preset I use</string>
+    <string name="profile_note">Notes</string>
+    <string name="profile_disclaimer">These are your own preferences. Neon Booster X uses the break reminder and the Do Not Disturb suggestion; graphics settings must be changed inside the game.</string>
+    <string name="profile_saved">Profile saved</string>
+    <string name="open_failed">Couldn\'t open the game</string>
+    <string name="open_session_started_fmt">Session started for %1$s</string>
+    <string name="dnd_prompt_title">Do Not Disturb is off</string>
+    <string name="dnd_prompt_body">You asked to be reminded before playing this game. Turn it on first?</string>
+    <string name="dnd_open_settings">Open settings</string>
+    <string name="dnd_launch_anyway">Open game anyway</string>
+    <string name="perf_title">Performance monitor</string>
+    <string name="perf_live">Live</string>
+    <string name="perf_history">History</string>
+    <string name="perf_pause">Pause</string>
+    <string name="perf_resume">Resume</string>
+    <string name="perf_clear_history">Clear history</string>
+    <string name="perf_live_window">Readings every 2 seconds while this screen is open (last 5 minutes).</string>
+    <string name="perf_history_window">Saved points, one per about 30 seconds of monitoring.</string>
+    <string name="perf_history_empty">No history yet</string>
+    <string name="perf_collecting">Collecting data. Keep this screen open for a few seconds.</string>
+    <string name="perf_fps_title">App UI frame rate</string>
+    <string name="perf_fps_note">Measured from this app\'s own screen frames. It is not the FPS of any game.</string>
+    <string name="perf_saver_note">FPS meter is paused in battery saver mode.</string>
+    <string name="perf_jank_fmt">Dropped frames: %1$s</string>
+    <string name="perf_refresh_fmt">Display refresh: %1$s Hz (max %2$s Hz)</string>
+    <string name="perf_game_fps_title">Game FPS</string>
+    <string name="perf_game_fps_body">Unavailable. Android doesn\'t let regular apps measure other apps\' FPS, so this app doesn\'t show a number.</string>
+    <string name="perf_disclaimer_title">About performance</string>
+    <string name="perf_disclaimer_body">Neon Booster X does not raise FPS. Game performance depends on your device, the game and Android\'s limits. Use these readings to spot heat, low battery or full storage.</string>
+    <string name="tools_title">Gaming tools</string>
+    <string name="session_title">Gaming session</string>
+    <string name="session_idle_hint">Start a session to time your play and get break reminders. Sessions only run when you press Start.</string>
+    <string name="session_other">Other game</string>
+    <string name="session_name_hint">Game name</string>
+    <string name="session_break_label">Break reminder</string>
+    <string name="session_start">Start session</string>
+    <string name="session_stop">Stop and save</string>
+    <string name="session_playing_fmt">Playing %1$s</string>
+    <string name="session_break_due_fmt">Break time! You\'ve played for %1$d min.</string>
+    <string name="session_took_break">I took a break</string>
+    <string name="session_saved_fmt">Session saved (%1$s)</string>
+    <string name="session_notif_hint">Turn on notifications in Settings to get reminders when the app is in the background.</string>
+    <string name="dnd_title">Do Not Disturb</string>
+    <string name="dnd_on">On</string>
+    <string name="dnd_off">Off</string>
+    <string name="dnd_unknown">Status unavailable</string>
+    <string name="dnd_open">Open settings</string>
+    <string name="dnd_note">Opens Android\'s own settings. You switch it on yourself; this app never changes system settings.</string>
+    <string name="tool_launcher">Game launcher</string>
+    <string name="tool_launcher_sub">Open your library games</string>
+    <string name="tool_battery">Battery</string>
+    <string name="tool_battery_sub">Level, health, temperature</string>
+    <string name="tool_network">Network</string>
+    <string name="tool_network_sub">Connection status</string>
+    <string name="tool_storage">Storage</string>
+    <string name="tool_storage_sub">Free space and cleanup</string>
+    <string name="tool_graphics">Graphics guide</string>
+    <string name="tool_graphics_sub">Tips for smoother play</string>
+    <string name="tool_sessions">Session history</string>
+    <string name="tool_sessions_sub">Your recorded sessions</string>
+    <string name="tool_settings">Animations and theme</string>
+    <string name="tool_settings_sub">Look, language, alerts</string>
+    <string name="tools_limits_title">What this app can\'t do</string>
+    <string name="tools_limits_body">It can\'t clear other apps\' RAM, delete other apps\' data or boost FPS. Android doesn\'t allow that without root, and no honest app can promise it. It never asks for root, Accessibility or VPN access.</string>
+    <string name="launcher_title">Game launcher</string>
+    <string name="launcher_body">Open games from your library. If a game\'s profile has a break reminder, a session starts automatically.</string>
+    <string name="launcher_empty_title">No games yet</string>
+    <string name="launcher_empty_body">Add games in the Games tab first.</string>
+    <string name="battery_title">Battery</string>
+    <string name="battery_status">Status</string>
+    <string name="battery_source">Power source</string>
+    <string name="battery_health">Health</string>
+    <string name="battery_temp">Temperature</string>
+    <string name="battery_voltage">Voltage</string>
+    <string name="battery_tech">Technology</string>
+    <string name="battery_cycles">Charge cycles</string>
+    <string name="battery_note">Warning starts at 40 °C or when Android reports moderate thermal status. Values come straight from Android; unsupported ones are marked instead of guessed.</string>
+    <string name="charge_charging">Charging</string>
+    <string name="charge_discharging">Discharging</string>
+    <string name="charge_full">Full</string>
+    <string name="charge_not_charging">Plugged in, not charging</string>
+    <string name="charge_unknown">Unknown</string>
+    <string name="plug_none">Unplugged</string>
+    <string name="plug_ac">Wall charger</string>
+    <string name="plug_usb">USB</string>
+    <string name="plug_wireless">Wireless</string>
+    <string name="plug_unknown">Unknown</string>
+    <string name="health_good">Good</string>
+    <string name="health_overheat">Overheated</string>
+    <string name="health_dead">Dead</string>
+    <string name="health_over_voltage">Over voltage</string>
+    <string name="health_failure">Failure</string>
+    <string name="health_cold">Cold</string>
+    <string name="health_unknown">Unknown</string>
+    <string name="net_title">Network</string>
+    <string name="net_connected">Connected</string>
+    <string name="net_disconnected">Not connected</string>
+    <string name="net_type">Connection type</string>
+    <string name="net_validated">Internet verified</string>
+    <string name="net_metered">Metered (data plan)</string>
+    <string name="net_down">Download estimate</string>
+    <string name="net_up">Upload estimate</string>
+    <string name="net_signal">Signal strength</string>
+    <string name="net_note">Speeds are estimates from Android, not a speed test. This app has no internet permission, so it sends nothing anywhere.</string>
+    <string name="transport_none">None</string>
+    <string name="transport_wifi">Wi-Fi</string>
+    <string name="transport_cellular">Mobile data</string>
+    <string name="transport_ethernet">Ethernet</string>
+    <string name="transport_bluetooth">Bluetooth</string>
+    <string name="transport_vpn">VPN</string>
+    <string name="transport_other">Other</string>
+    <string name="storage_title">Storage</string>
+    <string name="storage_total">Total</string>
+    <string name="storage_used">Used</string>
+    <string name="storage_free">Free</string>
+    <string name="storage_app_data">This app\'s data</string>
+    <string name="storage_cache">Temporary files</string>
+    <string name="storage_clean">Clear temporary files</string>
+    <string name="storage_clean_title">Clear temporary files?</string>
+    <string name="storage_clean_body">Only this app\'s cache is deleted. Your library, settings and history stay.</string>
+    <string name="storage_cleaned_fmt">Cleared %1$s of temporary files</string>
+    <string name="storage_clean_nothing">No temporary files to clear</string>
+    <string name="storage_note">This never touches other apps\' data. Android doesn\'t allow that.</string>
+    <string name="graphics_title">Graphics guide</string>
+    <string name="graphics_intro">Tap a tip to read it. These are general habits, not a promise of higher FPS.</string>
+    <string name="graphics_open_display">Display settings</string>
+    <string name="graphics_open_saver">Battery saver settings</string>
+    <string name="graphics_open_failed">This phone couldn\'t open that settings page</string>
+    <string name="sessions_title">Session history</string>
+    <string name="sessions_empty_title">No sessions yet</string>
+    <string name="sessions_empty_body">Start a session in Tools. Only sessions you start are recorded.</string>
+    <string name="sessions_total_fmt">%1$d sessions · %2$s total</string>
+    <string name="sessions_manual_note">Durations come from your Start and Stop taps, not automatic tracking.</string>
+    <string name="sessions_clear">Clear history</string>
+    <string name="sessions_clear_title">Clear session history?</string>
+    <string name="sessions_clear_body">All recorded sessions will be deleted from this phone.</string>
+    <string name="settings_title">Animations and theme</string>
+    <string name="set_theme">Neon theme</string>
+    <string name="set_language">Language</string>
+    <string name="lang_system">Phone default</string>
+    <string name="lang_id">Indonesian</string>
+    <string name="lang_en">English</string>
+    <string name="set_anim_section">Animations</string>
+    <string name="set_reduce_anim">Reduce animations</string>
+    <string name="set_reduce_anim_desc">Stops particles, pulses and page transitions.</string>
+    <string name="set_saver">Battery saver mode</string>
+    <string name="set_saver_desc">Turns off particles, the FPS meter and extra effects in this app.</string>
+    <string name="set_notif_section">Notifications</string>
+    <string name="set_notif_master">Allow notifications</string>
+    <string name="set_notif_master_desc">Needed for break reminders when the app is in the background. Android will ask for permission.</string>
+    <string name="set_notif_break">Break reminders</string>
+    <string name="set_notif_achievement">Achievement banners</string>
+    <string name="set_notif_health">Heat and battery alerts</string>
+    <string name="notif_denied">Notifications are blocked for this app. Allow them in Android settings.</string>
+    <string name="notif_system_off">Notifications are turned off in Android settings, so reminders can\'t appear.</string>
+    <string name="set_data_section">Your data</string>
+    <string name="set_wipe">Delete all data</string>
+    <string name="set_wipe_desc">Removes your library, sessions, history, XP and settings from this phone.</string>
+    <string name="set_wipe_title">Delete all data?</string>
+    <string name="set_wipe_body">This can\'t be undone.</string>
+    <string name="set_wipe_done">All data deleted</string>
+    <string name="profile_edit">Edit profile</string>
+    <string name="profile_nickname">Nickname</string>
+    <string name="profile_avatar">Avatar</string>
+    <string name="profile_level_fmt">Level %1$d</string>
+    <string name="profile_xp_fmt">%1$d XP</string>
+    <string name="profile_next_fmt">%1$d XP to the next level</string>
+    <string name="profile_xp_note">XP and badges come only from activity in this app (up to 150 XP a day) and stay on this phone.</string>
+    <string name="profile_badges">Badges</string>
+    <string name="badge_locked">Locked</string>
+    <string name="badge_unlocked_fmt">Badge unlocked: %1$s</string>
+    <string name="badge_xp_fmt">+%1$d XP</string>
+    <string name="stats_title">Your activity</string>
+    <string name="stat_label_scans">Device scans</string>
+    <string name="stat_label_launches">Games opened</string>
+    <string name="stat_label_sessions">Sessions</string>
+    <string name="stat_label_minutes">Minutes tracked</string>
+    <string name="stat_label_breaks">Breaks taken</string>
+    <string name="stat_label_added">Games added</string>
+    <string name="profile_links_title">More</string>
+    <string name="link_settings">Settings</string>
+    <string name="link_help">Help</string>
+    <string name="link_privacy">Privacy</string>
+    <string name="link_about">About</string>
+    <string name="about_title">About</string>
+    <string name="about_version_fmt">Version %1$s</string>
+    <string name="about_body">Neon Booster X is a companion for people who play on their phone. It shows real readings from Android, keeps a library of your games and helps you take breaks.</string>
+    <string name="about_can_title">What it does</string>
+    <string name="about_can_body">Reads RAM, storage, battery, temperature, thermal status, network state and display refresh from Android. Opens games you installed. Times your sessions and reminds you to rest. Measures its own UI frame rate.</string>
+    <string name="about_cannot_title">What it doesn\'t do</string>
+    <string name="about_cannot_body">It doesn\'t boost FPS, clean other apps\' RAM, read other games\' performance, show Play Store rankings, or use root, Accessibility or VPN. Anything Android doesn\'t expose is labeled unavailable.</string>
+    <string name="privacy_title">Privacy policy</string>
+    <string name="privacy_body">Neon Booster X keeps everything on your phone.\n\nWhat is stored: your theme and language, a nickname and avatar you choose, your game library, session history, monitoring history, XP and badges. It is kept in this app\'s private storage.\n\nWhat is never collected: no account, no ads, no analytics, no location, no contacts, no files. The app has no internet permission and cannot send data anywhere.\n\nPermissions: Network state, to show whether you are connected. Notifications, only if you turn on break reminders. The app lists apps that have a launcher icon so you can pick games to open; this list never leaves your phone.\n\nYour control: Settings &gt; Delete all data removes everything. Uninstalling the app removes it too.\n\nThis text is a starting template. Before publishing, host it at a public web address and have it reviewed for your situation.</string>
+    <string name="help_title">Help center</string>
+    <string name="help_perm_title">Permissions this app uses</string>
+    <string name="help_perm_body">Network state (normal permission, no prompt) and Notifications (asked only when you turn on reminders). No internet, location, Accessibility, VPN or root.</string>
+    <string name="notif_channel_break">Break reminders</string>
+    <string name="notif_channel_break_desc">Reminders to rest during a gaming session</string>
+    <string name="notif_break_title">Time for a break</string>
+    <string name="notif_break_text">You\'ve been playing %1$s for %2$d min. Stretch and drink some water.</string>
+    <string name="notif_action_took_break">I took a break</string>
+    <string-array name="game_categories">
+        <item>Action</item>
+        <item>Racing</item>
+        <item>RPG</item>
+        <item>Strategy</item>
+        <item>Sports</item>
+        <item>Puzzle</item>
+        <item>Casual</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="gfx_presets">
+        <item>Smooth</item>
+        <item>Balanced</item>
+        <item>Quality</item>
+    </string-array>
+    <string-array name="theme_names">
+        <item>Violet pulse</item>
+        <item>Cyan grid</item>
+        <item>Electric blue</item>
+        <item>Magenta rush</item>
+    </string-array>
+    <string-array name="badge_names">
+        <item>First scan</item>
+        <item>First launch</item>
+        <item>Collector</item>
+        <item>Full library</item>
+        <item>Session keeper</item>
+        <item>Healthy gamer</item>
+        <item>Theme explorer</item>
+        <item>Regular</item>
+    </string-array>
+    <string-array name="badge_descriptions">
+        <item>Run your first device scan</item>
+        <item>Open a game from the app</item>
+        <item>Add 5 games to your library</item>
+        <item>Add 10 games in total</item>
+        <item>Save 5 gaming sessions</item>
+        <item>Take 3 breaks when reminded</item>
+        <item>Try 3 different themes</item>
+        <item>Open the app 10 times</item>
+    </string-array>
+    <string-array name="graphics_tip_titles">
+        <item>Hold a steady frame rate</item>
+        <item>Lower shadows and effects first</item>
+        <item>Pick the smooth preset when warm</item>
+        <item>Take cooling breaks</item>
+        <item>Close apps you don\'t need</item>
+        <item>Keep brightness moderate</item>
+        <item>Update the game and Android</item>
+        <item>Check your phone\'s game mode</item>
+    </string-array>
+    <string-array name="graphics_tip_bodies">
+        <item>Choose a frame-rate cap your phone can hold. A steady 60 feels smoother than a 90 that keeps dropping.</item>
+        <item>Shadows, reflections and particle effects cost the most. Turn them down before lowering resolution.</item>
+        <item>When the phone feels warm, Android slows the chip down to cool it. A lighter preset keeps play smoother than fighting the heat.</item>
+        <item>Heat is the most common cause of sudden stutter. Pause for a few minutes and take the case off if it traps heat.</item>
+        <item>Swipe away apps you aren\'t using from the recents screen. Android manages memory itself, so this only helps if something heavy is open.</item>
+        <item>A very bright screen adds heat and drains the battery faster. Auto brightness is usually enough.</item>
+        <item>Updates often include performance fixes. Check the Play Store and Android system update.</item>
+        <item>Some phones have a game mode or game dashboard in Settings. If yours does, it is the right place for system-level options.</item>
+    </string-array>
+    <string-array name="help_faq_titles">
+        <item>Why is game FPS unavailable?</item>
+        <item>Does the app boost FPS or clean RAM?</item>
+        <item>Where do the numbers come from?</item>
+        <item>Why do reminders arrive late?</item>
+        <item>How are sessions recorded?</item>
+        <item>What does \"Most opened\" mean?</item>
+        <item>How do I delete my data?</item>
+    </string-array>
+    <string-array name="help_faq_bodies">
+        <item>Android doesn\'t let regular apps measure another app\'s frame rate. The app only measures its own screen, and says so.</item>
+        <item>No. Android doesn\'t allow regular apps to do either without root, and the app never asks for root.</item>
+        <item>From public Android APIs: ActivityManager for RAM, StatFs for storage, the battery broadcast for level and temperature, PowerManager for thermal status and ConnectivityManager for the network.</item>
+        <item>Reminders use inexact alarms so no special permission is needed. When the phone is in deep sleep, Android can delay them by several minutes. Notifications must also be allowed.</item>
+        <item>When you press Start in Tools, or open a game whose profile has a break reminder. Durations come from your taps, not automatic tracking.</item>
+        <item>How many times you opened a game from this app. There are no Play Store rankings because there is no official public data source for them.</item>
+        <item>Open Profile &gt; Settings &gt; Delete all data. Uninstalling the app also removes everything.</item>
+    </string-array>
+</resources>

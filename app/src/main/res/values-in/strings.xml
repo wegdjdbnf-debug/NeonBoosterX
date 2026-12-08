@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEON BOOSTER X</string>
+    <string name="app_tagline">Ultimate Gaming Hub</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_games">Game</string>
+    <string name="nav_performance">Performa</string>
+    <string name="nav_tools">Alat</string>
+    <string name="nav_profile">Profil</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_open_settings">Buka pengaturan</string>
+    <string name="status_normal">Normal</string>
+    <string name="status_warning">Peringatan</string>
+    <string name="status_unavailable">Tidak tersedia</string>
+    <string name="unsupported_device">Tidak didukung perangkat ini</string>
+    <string name="unsupported_android">Perlu versi Android lebih baru</string>
+    <string name="unsupported_restricted">Android tidak mengizinkan aplikasi membacanya</string>
+    <string name="loading_init">Menyiapkan</string>
+    <string name="label_yes">Ya</string>
+    <string name="label_no">Tidak</string>
+    <string name="home_subtitle">Data langsung dari ponsel Anda</string>
+    <string name="home_device_status">Status perangkat</string>
+    <string name="home_scan_device">Pindai perangkat</string>
+    <string name="home_scan_again">Pindai lagi</string>
+    <string name="home_scanning">Memindai:</string>
+    <string name="home_scan_done_fmt">Pemindaian selesai pukul %1$s</string>
+    <string name="home_scan_hint">Jalankan pemindaian untuk memeriksa semua data yang boleh dibaca aplikasi di ponsel ini.</string>
+    <string name="home_android_fmt">Android %1$s · API %2$d</string>
+    <string name="stat_ram">RAM</string>
+    <string name="stat_storage">Penyimpanan</string>
+    <string name="stat_battery">Baterai</string>
+    <string name="stat_thermal">Termal sistem</string>
+    <string name="stat_temperature">Suhu baterai</string>
+    <string name="stat_refresh">Refresh layar</string>
+    <string name="stat_fps_ui">Frame rate UI aplikasi</string>
+    <string name="stat_ram_sub_fmt">%1$s dari %2$s terpakai</string>
+    <string name="stat_storage_sub_fmt">%1$s kosong dari %2$s</string>
+    <string name="stat_thermal_sub_fmt">Termal sistem: %1$s</string>
+    <string name="home_game_perf_title">Performa game</string>
+    <string name="home_game_perf_body">Tidak tersedia. Android tidak mengizinkan aplikasi biasa membaca FPS atau performa game lain, jadi tidak ada angka yang ditampilkan daripada menebak.</string>
+    <string name="home_quick_title">Aksi cepat</string>
+    <string name="quick_scan">Pindai perangkat</string>
+    <string name="quick_library">Perpustakaan game</string>
+    <string name="quick_monitor">Pantau performa</string>
+    <string name="quick_tools">Alat gaming</string>
+    <string name="home_alert_hot">Ponsel Anda terasa panas. Istirahatlah sebentar atau turunkan grafis di dalam game.</string>
+    <string name="home_alert_battery">Baterai menipis. Colokkan charger sebelum bermain lama.</string>
+    <string name="home_active_session_fmt">Sesi berjalan: %1$s</string>
+    <string name="scan_step_device">Perangkat</string>
+    <string name="scan_step_memory">Memori</string>
+    <string name="scan_step_storage">Penyimpanan</string>
+    <string name="scan_step_battery">Baterai</string>
+    <string name="scan_step_thermal">Termal</string>
+    <string name="scan_step_network">Jaringan</string>
+    <string name="scan_step_display">Layar</string>
+    <string name="scan_step_games">Library</string>
+    <string name="thermal_none">Normal</string>
+    <string name="thermal_light">Ringan</string>
+    <string name="thermal_moderate">Sedang</string>
+    <string name="thermal_severe">Berat</string>
+    <string name="thermal_critical">Kritis</string>
+    <string name="thermal_emergency">Darurat</string>
+    <string name="thermal_shutdown">Mati paksa</string>
+    <string name="games_title">Perpustakaan game</string>
+    <string name="games_slots_fmt">%1$d dari %2$d slot terpakai</string>
+    <string name="games_search_hint">Cari game</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_installed">Terpasang</string>
+    <string name="filter_not_installed">Belum terpasang</string>
+    <string name="sort_label">Urutkan</string>
+    <string name="sort_popularity">Paling sering dibuka</string>
+    <string name="sort_name">Nama</string>
+    <string name="sort_last_played">Terakhir dimainkan</string>
+    <string name="sort_note">\"Paling sering dibuka\" menghitung seberapa sering Anda membuka game lewat aplikasi ini. Peringkat Play Store tidak ditampilkan karena tidak ada sumber data publik resmi untuk itu.</string>
+    <string name="game_status_installed">Terpasang</string>
+    <string name="game_status_missing">Belum terpasang</string>
+    <string name="game_open">Buka game</string>
+    <string name="game_not_installed_btn">Belum terpasang</string>
+    <string name="game_profile">Profil game</string>
+    <string name="game_last_played_fmt">Terakhir dibuka %1$s</string>
+    <string name="game_never_played">Belum dibuka dari aplikasi ini</string>
+    <string name="game_opened_fmt">Dibuka %1$d kali di sini</string>
+    <string name="games_empty_title">Library Anda masih kosong</string>
+    <string name="games_empty_body">Tambahkan hingga 10 game. Pilih dari aplikasi terpasang atau ketik namanya.</string>
+    <string name="games_empty_filtered_title">Tidak ada game yang cocok</string>
+    <string name="games_empty_filtered_body">Ubah pencarian atau filter untuk melihat lebih banyak.</string>
+    <string name="games_add">Tambah game</string>
+    <string name="add_title">Tambah game</string>
+    <string name="add_tab_installed">Aplikasi terpasang</string>
+    <string name="add_tab_manual">Detail</string>
+    <string name="add_search_apps">Cari aplikasi</string>
+    <string name="add_only_games">Hanya aplikasi yang ditandai Android sebagai game</string>
+    <string name="add_loading_apps">Membaca aplikasi</string>
+    <string name="add_no_apps">Tidak ada aplikasi yang cocok. Matikan filter game saja atau tambahkan lewat nama.</string>
+    <string name="add_failed_apps">Gagal membaca aplikasi terpasang</string>
+    <string name="add_pick_hint">Tambahkan game dengan mengetik namanya di tab Detail.</string>
+    <string name="add_field_name">Nama game</string>
+    <string name="add_field_package">Nama paket (opsional, diperlukan untuk membuka game)</string>
+    <string name="add_field_category">Kategori</string>
+    <string name="add_confirm">Tambah ke library</string>
+    <string name="add_result_added">Game ditambahkan</string>
+    <string name="add_result_full">Library penuh. Hapus satu game dulu.</string>
+    <string name="add_result_duplicate">Game itu sudah ada di library</string>
+    <string name="add_result_invalid">Isi nama game</string>
+    <string name="delete_title">Hapus game?</string>
+    <string name="delete_body_fmt">Hapus %1$s dari library? Game tetap terpasang di ponsel Anda.</string>
+    <string name="delete_done">Game dihapus</string>
+    <string name="profile_title_fmt">Profil %1$s</string>
+    <string name="profile_break">Pengingat istirahat</string>
+    <string name="profile_break_off">Mati</string>
+    <string name="profile_break_fmt">%1$d mnt</string>
+    <string name="profile_dnd">Sarankan Jangan Ganggu sebelum membuka</string>
+    <string name="profile_graphics">Preset grafis yang saya pakai</string>
+    <string name="profile_note">Catatan</string>
+    <string name="profile_disclaimer">Ini preferensi pribadi Anda. Neon Booster X memakai pengingat istirahat dan saran Jangan Ganggu; pengaturan grafis harus diubah di dalam game.</string>
+    <string name="profile_saved">Profil disimpan</string>
+    <string name="open_failed">Game tidak bisa dibuka</string>
+    <string name="open_session_started_fmt">Sesi dimulai untuk %1$s</string>
+    <string name="dnd_prompt_title">Jangan Ganggu sedang mati</string>
+    <string name="dnd_prompt_body">Anda meminta diingatkan sebelum memainkan game ini. Nyalakan dulu?</string>
+    <string name="dnd_open_settings">Buka pengaturan</string>
+    <string name="dnd_launch_anyway">Tetap buka game</string>
+    <string name="perf_title">Pantau performa</string>
+    <string name="perf_live">Langsung</string>
+    <string name="perf_history">Riwayat</string>
+    <string name="perf_pause">Jeda</string>
+    <string name="perf_resume">Lanjut</string>
+    <string name="perf_clear_history">Hapus riwayat</string>
+    <string name="perf_live_window">Pembacaan tiap 2 detik selama layar ini terbuka (5 menit terakhir).</string>
+    <string name="perf_history_window">Titik tersimpan, satu per sekitar 30 detik pemantauan.</string>
+    <string name="perf_history_empty">Belum ada riwayat</string>
+    <string name="perf_collecting">Mengumpulkan data. Biarkan layar ini terbuka beberapa detik.</string>
+    <string name="perf_fps_title">Frame rate UI aplikasi</string>
+    <string name="perf_fps_note">Diukur dari frame layar aplikasi ini sendiri. Ini bukan FPS game mana pun.</string>
+    <string name="perf_saver_note">Pengukur FPS dijeda saat mode hemat baterai.</string>
+    <string name="perf_jank_fmt">Frame terlewat: %1$s</string>
+    <string name="perf_refresh_fmt">Refresh layar: %1$s Hz (maks %2$s Hz)</string>
+    <string name="perf_game_fps_title">FPS game</string>
+    <string name="perf_game_fps_body">Tidak tersedia. Android tidak mengizinkan aplikasi biasa mengukur FPS aplikasi lain, jadi aplikasi ini tidak menampilkan angka.</string>
+    <string name="perf_disclaimer_title">Tentang performa</string>
+    <string name="perf_disclaimer_body">Neon Booster X tidak menaikkan FPS. Performa game bergantung pada perangkat, game, dan batasan Android. Gunakan data ini untuk mengenali panas, baterai rendah, atau penyimpanan penuh.</string>
+    <string name="tools_title">Alat gaming</string>
+    <string name="session_title">Sesi gaming</string>
+    <string name="session_idle_hint">Mulai sesi untuk mencatat waktu bermain dan mendapat pengingat istirahat. Sesi hanya berjalan saat Anda menekan Mulai.</string>
+    <string name="session_other">Game lain</string>
+    <string name="session_name_hint">Nama game</string>
+    <string name="session_break_label">Pengingat istirahat</string>
+    <string name="session_start">Mulai sesi</string>
+    <string name="session_stop">Berhenti dan simpan</string>
+    <string name="session_playing_fmt">Bermain %1$s</string>
+    <string name="session_break_due_fmt">Waktunya istirahat! Anda sudah bermain %1$d menit.</string>
+    <string name="session_took_break">Sudah istirahat</string>
+    <string name="session_saved_fmt">Sesi disimpan (%1$s)</string>
+    <string name="session_notif_hint">Aktifkan notifikasi di Pengaturan untuk menerima pengingat saat aplikasi di latar belakang.</string>
+    <string name="dnd_title">Jangan Ganggu</string>
+    <string name="dnd_on">Aktif</string>
+    <string name="dnd_off">Mati</string>
+    <string name="dnd_unknown">Status tidak tersedia</string>
+    <string name="dnd_open">Buka pengaturan</string>
+    <string name="dnd_note">Membuka pengaturan Android. Anda sendiri yang menyalakannya; aplikasi ini tidak pernah mengubah pengaturan sistem.</string>
+    <string name="tool_launcher">Peluncur game</string>
+    <string name="tool_launcher_sub">Buka game di library</string>
+    <string name="tool_battery">Baterai</string>
+    <string name="tool_battery_sub">Level, kesehatan, suhu</string>
+    <string name="tool_network">Jaringan</string>
+    <string name="tool_network_sub">Status koneksi</string>
+    <string name="tool_storage">Penyimpanan</string>
+    <string name="tool_storage_sub">Ruang kosong dan pembersihan</string>
+    <string name="tool_graphics">Panduan grafis</string>
+    <string name="tool_graphics_sub">Tips agar bermain lebih lancar</string>
+    <string name="tool_sessions">Riwayat sesi</string>
+    <string name="tool_sessions_sub">Sesi yang Anda catat</string>
+    <string name="tool_settings">Animasi dan tema</string>
+    <string name="tool_settings_sub">Tampilan, bahasa, notifikasi</string>
+    <string name="tools_limits_title">Yang tidak bisa dilakukan aplikasi ini</string>
+    <string name="tools_limits_body">Aplikasi ini tidak bisa membersihkan RAM aplikasi lain, menghapus data aplikasi lain, atau menaikkan FPS. Android tidak mengizinkannya tanpa root, dan tidak ada aplikasi jujur yang bisa menjanjikannya. Aplikasi ini tidak pernah meminta akses root, Accessibility, atau VPN.</string>
+    <string name="launcher_title">Peluncur game</string>
+    <string name="launcher_body">Buka game dari library. Jika profil game punya pengingat istirahat, sesi dimulai otomatis.</string>
+    <string name="launcher_empty_title">Belum ada game</string>
+    <string name="launcher_empty_body">Tambahkan game di tab Game terlebih dulu.</string>
+    <string name="battery_title">Baterai</string>
+    <string name="battery_status">Status</string>
+    <string name="battery_source">Sumber daya</string>
+    <string name="battery_health">Kesehatan</string>
+    <string name="battery_temp">Suhu</string>
+    <string name="battery_voltage">Tegangan</string>
+    <string name="battery_tech">Teknologi</string>
+    <string name="battery_cycles">Siklus pengisian</string>
+    <string name="battery_note">Peringatan muncul pada 40 °C atau saat Android melaporkan status termal sedang. Nilai berasal langsung dari Android; yang tidak didukung ditandai, bukan ditebak.</string>
+    <string name="charge_charging">Mengisi daya</string>
+    <string name="charge_discharging">Memakai baterai</string>
+    <string name="charge_full">Penuh</string>
+    <string name="charge_not_charging">Tercolok, tidak mengisi</string>
+    <string name="charge_unknown">Tidak diketahui</string>
+    <string name="plug_none">Tidak tercolok</string>
+    <string name="plug_ac">Charger dinding</string>
+    <string name="plug_usb">USB</string>
+    <string name="plug_wireless">Nirkabel</string>
+    <string name="plug_unknown">Tidak diketahui</string>
+    <string name="health_good">Baik</string>
+    <string name="health_overheat">Terlalu panas</string>
+    <string name="health_dead">Rusak</string>
+    <string name="health_over_voltage">Tegangan berlebih</string>
+    <string name="health_failure">Gagal</string>
+    <string name="health_cold">Dingin</string>
+    <string name="health_unknown">Tidak diketahui</string>
+    <string name="net_title">Jaringan</string>
+    <string name="net_connected">Terhubung</string>
+    <string name="net_disconnected">Tidak terhubung</string>
+    <string name="net_type">Jenis koneksi</string>
+    <string name="net_validated">Internet terverifikasi</string>
+    <string name="net_metered">Berkuota</string>
+    <string name="net_down">Perkiraan unduh</string>
+    <string name="net_up">Perkiraan unggah</string>
+    <string name="net_signal">Kekuatan sinyal</string>
+    <string name="net_note">Kecepatan adalah perkiraan dari Android, bukan uji kecepatan. Aplikasi ini tidak punya izin internet, jadi tidak mengirim apa pun ke mana pun.</string>
+    <string name="transport_none">Tidak ada</string>
+    <string name="transport_wifi">Wi-Fi</string>
+    <string name="transport_cellular">Data seluler</string>
+    <string name="transport_ethernet">Ethernet</string>
+    <string name="transport_bluetooth">Bluetooth</string>
+    <string name="transport_vpn">VPN</string>
+    <string name="transport_other">Lainnya</string>
+    <string name="storage_title">Penyimpanan</string>
+    <string name="storage_total">Total</string>
+    <string name="storage_used">Terpakai</string>
+    <string name="storage_free">Kosong</string>
+    <string name="storage_app_data">Data aplikasi ini</string>
+    <string name="storage_cache">File sementara</string>
+    <string name="storage_clean">Hapus file sementara</string>
+    <string name="storage_clean_title">Hapus file sementara?</string>
+    <string name="storage_clean_body">Hanya cache aplikasi ini yang dihapus. Library, pengaturan, dan riwayat tetap ada.</string>
+    <string name="storage_cleaned_fmt">Menghapus %1$s file sementara</string>
+    <string name="storage_clean_nothing">Tidak ada file sementara untuk dihapus</string>
+    <string name="storage_note">Ini tidak pernah menyentuh data aplikasi lain. Android tidak mengizinkannya.</string>
+    <string name="graphics_title">Panduan grafis</string>
+    <string name="graphics_intro">Ketuk tips untuk membacanya. Ini kebiasaan umum, bukan janji FPS lebih tinggi.</string>
+    <string name="graphics_open_display">Pengaturan layar</string>
+    <string name="graphics_open_saver">Pengaturan penghemat baterai</string>
+    <string name="graphics_open_failed">Ponsel ini tidak bisa membuka halaman pengaturan itu</string>
+    <string name="sessions_title">Riwayat sesi</string>
+    <string name="sessions_empty_title">Belum ada sesi</string>
+    <string name="sessions_empty_body">Mulai sesi di Alat. Hanya sesi yang Anda mulai yang dicatat.</string>
+    <string name="sessions_total_fmt">%1$d sesi · total %2$s</string>
+    <string name="sessions_manual_note">Durasi berasal dari tombol Mulai dan Berhenti Anda, bukan pelacakan otomatis.</string>
+    <string name="sessions_clear">Hapus riwayat</string>
+    <string name="sessions_clear_title">Hapus riwayat sesi?</string>
+    <string name="sessions_clear_body">Semua sesi yang tercatat akan dihapus dari ponsel ini.</string>
+    <string name="settings_title">Animasi dan tema</string>
+    <string name="set_theme">Tema neon</string>
+    <string name="set_language">Bahasa</string>
+    <string name="lang_system">Ikuti ponsel</string>
+    <string name="lang_id">Indonesia</string>
+    <string name="lang_en">Inggris</string>
+    <string name="set_anim_section">Animasi</string>
+    <string name="set_reduce_anim">Kurangi animasi</string>
+    <string name="set_reduce_anim_desc">Menghentikan partikel, denyut, dan transisi halaman.</string>
+    <string name="set_saver">Mode hemat baterai</string>
+    <string name="set_saver_desc">Mematikan partikel, pengukur FPS, dan efek tambahan di aplikasi ini.</string>
+    <string name="set_notif_section">Notifikasi</string>
+    <string name="set_notif_master">Izinkan notifikasi</string>
+    <string name="set_notif_master_desc">Diperlukan untuk pengingat istirahat saat aplikasi di latar belakang. Android akan meminta izin.</string>
+    <string name="set_notif_break">Pengingat istirahat</string>
+    <string name="set_notif_achievement">Banner pencapaian</string>
+    <string name="set_notif_health">Peringatan panas dan baterai</string>
+    <string name="notif_denied">Notifikasi diblokir untuk aplikasi ini. Izinkan di pengaturan Android.</string>
+    <string name="notif_system_off">Notifikasi dimatikan di pengaturan Android, jadi pengingat tidak bisa muncul.</string>
+    <string name="set_data_section">Data Anda</string>
+    <string name="set_wipe">Hapus semua data</string>
+    <string name="set_wipe_desc">Menghapus library, sesi, riwayat, XP, dan pengaturan dari ponsel ini.</string>
+    <string name="set_wipe_title">Hapus semua data?</string>
+    <string name="set_wipe_body">Tindakan ini tidak bisa dibatalkan.</string>
+    <string name="set_wipe_done">Semua data dihapus</string>
+    <string name="profile_edit">Ubah profil</string>
+    <string name="profile_nickname">Nama panggilan</string>
+    <string name="profile_avatar">Avatar</string>
+    <string name="profile_level_fmt">Level %1$d</string>
+    <string name="profile_xp_fmt">%1$d XP</string>
+    <string name="profile_next_fmt">%1$d XP lagi ke level berikutnya</string>
+    <string name="profile_xp_note">XP dan badge hanya berasal dari aktivitas di aplikasi ini (maksimal 150 XP per hari) dan tersimpan di ponsel ini.</string>
+    <string name="profile_badges">Badge</string>
+    <string name="badge_locked">Terkunci</string>
+    <string name="badge_unlocked_fmt">Badge terbuka: %1$s</string>
+    <string name="badge_xp_fmt">+%1$d XP</string>
+    <string name="stats_title">Aktivitas Anda</string>
+    <string name="stat_label_scans">Pemindaian</string>
+    <string name="stat_label_launches">Game dibuka</string>
+    <string name="stat_label_sessions">Sesi</string>
+    <string name="stat_label_minutes">Menit tercatat</string>
+    <string name="stat_label_breaks">Istirahat</string>
+    <string name="stat_label_added">Game ditambahkan</string>
+    <string name="profile_links_title">Lainnya</string>
+    <string name="link_settings">Pengaturan</string>
+    <string name="link_help">Bantuan</string>
+    <string name="link_privacy">Privasi</string>
+    <string name="link_about">Tentang</string>
+    <string name="about_title">Tentang</string>
+    <string name="about_version_fmt">Versi %1$s</string>
+    <string name="about_body">Neon Booster X adalah pendamping bagi pemain game di ponsel. Aplikasi ini menampilkan data nyata dari Android, menyimpan library game Anda, dan membantu Anda beristirahat.</string>
+    <string name="about_can_title">Yang bisa dilakukan</string>
+    <string name="about_can_body">Membaca RAM, penyimpanan, baterai, suhu, status termal, status jaringan, dan refresh layar dari Android. Membuka game yang Anda pasang. Mencatat sesi dan mengingatkan istirahat. Mengukur frame rate UI-nya sendiri.</string>
+    <string name="about_cannot_title">Yang tidak dilakukan</string>
+    <string name="about_cannot_body">Aplikasi ini tidak menaikkan FPS, membersihkan RAM aplikasi lain, membaca performa game lain, menampilkan peringkat Play Store, atau memakai root, Accessibility, dan VPN. Apa pun yang tidak dibuka Android ditandai tidak tersedia.</string>
+    <string name="privacy_title">Kebijakan privasi</string>
+    <string name="privacy_body">Neon Booster X menyimpan semuanya di ponsel Anda.\n\nYang disimpan: tema dan bahasa, nama panggilan dan avatar pilihan Anda, library game, riwayat sesi, riwayat pemantauan, XP, dan badge. Semuanya ada di penyimpanan privat aplikasi ini.\n\nYang tidak pernah dikumpulkan: tidak ada akun, iklan, analitik, lokasi, kontak, atau file. Aplikasi tidak punya izin internet dan tidak bisa mengirim data ke mana pun.\n\nIzin: Status jaringan, untuk menampilkan apakah Anda terhubung. Notifikasi, hanya jika Anda menyalakan pengingat istirahat. Aplikasi membaca daftar aplikasi yang punya ikon launcher agar Anda bisa memilih game untuk dibuka; daftar ini tidak pernah keluar dari ponsel Anda.\n\nKendali Anda: Pengaturan &gt; Hapus semua data menghapus semuanya. Menghapus aplikasi juga menghapusnya.\n\nTeks ini adalah templat awal. Sebelum dipublikasikan, taruh di alamat web publik dan minta ditinjau sesuai kondisi Anda.</string>
+    <string name="help_title">Pusat bantuan</string>
+    <string name="help_perm_title">Izin yang dipakai aplikasi ini</string>
+    <string name="help_perm_body">Status jaringan (izin biasa, tanpa permintaan) dan Notifikasi (diminta hanya saat Anda menyalakan pengingat). Tanpa internet, lokasi, Accessibility, VPN, atau root.</string>
+    <string name="notif_channel_break">Pengingat istirahat</string>
+    <string name="notif_channel_break_desc">Pengingat untuk beristirahat saat sesi gaming</string>
+    <string name="notif_break_title">Waktunya istirahat</string>
+    <string name="notif_break_text">Anda sudah bermain %1$s selama %2$d menit. Regangkan badan dan minum air.</string>
+    <string name="notif_action_took_break">Sudah istirahat</string>
+    <string-array name="game_categories">
+        <item>Aksi</item>
+        <item>Balap</item>
+        <item>RPG</item>
+        <item>Strategi</item>
+        <item>Olahraga</item>
+        <item>Teka-teki</item>
+        <item>Kasual</item>
+        <item>Lainnya</item>
+    </string-array>
+    <string-array name="gfx_presets">
+        <item>Lancar</item>
+        <item>Seimbang</item>
+        <item>Kualitas</item>
+    </string-array>
+    <string-array name="theme_names">
+        <item>Ungu denyut</item>
+        <item>Cyan grid</item>
+        <item>Biru elektrik</item>
+        <item>Magenta</item>
+    </string-array>
+    <string-array name="badge_names">
+        <item>Pemindaian pertama</item>
+        <item>Peluncuran pertama</item>
+        <item>Kolektor</item>
+        <item>Library penuh</item>
+        <item>Pencatat sesi</item>
+        <item>Gamer sehat</item>
+        <item>Penjelajah tema</item>
+        <item>Pengunjung setia</item>
+    </string-array>
+    <string-array name="badge_descriptions">
+        <item>Jalankan pemindaian perangkat pertama</item>
+        <item>Buka game lewat aplikasi</item>
+        <item>Tambahkan 5 game ke library</item>
+        <item>Tambahkan total 10 game</item>
+        <item>Simpan 5 sesi gaming</item>
+        <item>Istirahat 3 kali saat diingatkan</item>
+        <item>Coba 3 tema berbeda</item>
+        <item>Buka aplikasi 10 kali</item>
+    </string-array>
+    <string-array name="graphics_tip_titles">
+        <item>Jaga frame rate tetap stabil</item>
+        <item>Turunkan bayangan dan efek dulu</item>
+        <item>Pakai preset lancar saat ponsel hangat</item>
+        <item>Beri jeda untuk mendingin</item>
+        <item>Tutup aplikasi yang tidak perlu</item>
+        <item>Jaga kecerahan tetap sedang</item>
+        <item>Perbarui game dan Android</item>
+        <item>Cek mode game di ponsel Anda</item>
+    </string-array>
+    <string-array name="graphics_tip_bodies">
+        <item>Pilih batas frame rate yang sanggup dijaga ponsel Anda. 60 yang stabil terasa lebih mulus daripada 90 yang terus turun.</item>
+        <item>Bayangan, pantulan, dan efek partikel paling berat. Turunkan itu dulu sebelum menurunkan resolusi.</item>
+        <item>Saat ponsel terasa hangat, Android memperlambat chip agar mendingin. Preset yang lebih ringan membuat bermain lebih mulus daripada melawan panas.</item>
+        <item>Panas adalah penyebab paling umum patah-patah mendadak. Jeda beberapa menit dan lepas casing bila menahan panas.</item>
+        <item>Geser aplikasi yang tidak dipakai dari layar recents. Android mengatur memori sendiri, jadi ini hanya membantu bila ada aplikasi berat yang terbuka.</item>
+        <item>Layar yang sangat terang menambah panas dan menguras baterai. Kecerahan otomatis biasanya sudah cukup.</item>
+        <item>Pembaruan sering memuat perbaikan performa. Cek Play Store dan pembaruan sistem Android.</item>
+        <item>Sebagian ponsel punya mode game atau dasbor game di Pengaturan. Jika ada, itulah tempat untuk opsi tingkat sistem.</item>
+    </string-array>
+    <string-array name="help_faq_titles">
+        <item>Kenapa FPS game tidak tersedia?</item>
+        <item>Apakah aplikasi menaikkan FPS atau membersihkan RAM?</item>
+        <item>Dari mana angka-angkanya?</item>
+        <item>Kenapa pengingat datang terlambat?</item>
+        <item>Bagaimana sesi dicatat?</item>
+        <item>Apa arti \"Paling sering dibuka\"?</item>
+        <item>Bagaimana menghapus data saya?</item>
+    </string-array>
+    <string-array name="help_faq_bodies">
+        <item>Android tidak mengizinkan aplikasi biasa mengukur frame rate aplikasi lain. Aplikasi hanya mengukur layarnya sendiri dan menyebutkannya.</item>
+        <item>Tidak. Android tidak mengizinkan aplikasi biasa melakukan keduanya tanpa root, dan aplikasi ini tidak pernah meminta root.</item>
+        <item>Dari API publik Android: ActivityManager untuk RAM, StatFs untuk penyimpanan, broadcast baterai untuk level dan suhu, PowerManager untuk status termal, dan ConnectivityManager untuk jaringan.</item>
+        <item>Pengingat memakai alarm tidak-eksak sehingga tidak perlu izin khusus. Saat ponsel tidur lelap, Android bisa menundanya beberapa menit. Notifikasi juga harus diizinkan.</item>
+        <item>Saat Anda menekan Mulai di Alat, atau membuka game yang profilnya punya pengingat istirahat. Durasi berasal dari tombol Anda, bukan pelacakan otomatis.</item>
+        <item>Berapa kali Anda membuka game dari aplikasi ini. Tidak ada peringkat Play Store karena tidak ada sumber data publik resmi untuk itu.</item>
+        <item>Buka Profil &gt; Pengaturan &gt; Hapus semua data. Menghapus aplikasi juga menghapus semuanya.</item>
+    </string-array>
+</resources>
