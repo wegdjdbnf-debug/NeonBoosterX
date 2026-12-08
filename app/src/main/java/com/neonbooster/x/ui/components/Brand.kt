@@ -1,7 +1,7 @@
 @file:Suppress("DEPRECATION")
 
 package com.neonbooster.x.ui.components
-
+import androidx.compose.foundation.layout.matchParentSize
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
