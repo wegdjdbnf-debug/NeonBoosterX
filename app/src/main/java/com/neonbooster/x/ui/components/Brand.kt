@@ -1,6 +1,7 @@
 @file:Suppress("DEPRECATION")
 
 package com.neonbooster.x.ui.components
+
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -261,7 +262,7 @@ data class UiFps(val fps: Float?, val jankPercent: Float?)
  * Ini BUKAN FPS game lain — Android tidak mengizinkan aplikasi biasa mengukurnya.
  */
 @Composable
-fun rememberUiFps(enabled: Boolean, refreshHz: Float?): State<UiFps> {
+fun rememberUiFps(enabled: Boolean, refreshHz: Float?, maxMs: Long = Long.MAX_VALUE): State<UiFps> {
     val state = remember { mutableStateOf(UiFps(null, null)) }
     val lifecycle = LocalLifecycleOwner.current.lifecycle
     val hz by rememberUpdatedState(refreshHz ?: 60f)
@@ -275,9 +276,13 @@ fun rememberUiFps(enabled: Boolean, refreshHz: Float?): State<UiFps> {
             var last = 0L
             var frames = 0
             var jank = 0
-            while (true) {
+            var begin = 0L
+            var done = false
+            while (!done) {
                 withFrameNanos { now ->
                     val expected = 1_000_000_000.0 / hz
+                    if (begin == 0L) begin = now
+                    if ((now - begin) / 1_000_000L >= maxMs) done = true
                     if (windowStart == 0L) windowStart = now
                     if (last != 0L) {
                         frames++
